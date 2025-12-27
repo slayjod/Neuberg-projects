@@ -1,0 +1,34 @@
+/*HEADER COLOR CHANGES CSS START*/
+.skin-blue .main-header .logo{    background: #000000 !important;width: 230px !Important;}
+.skin-blue .main-header .logo img{width:100%;}
+.skin-blue header.main-header{    background: #000000 !important;}
+.skin-blue .main-header .navbar{    background: #000000 !important;}
+/*HEADER COLOR CHANGES CSS END*/
+
+/*SIDEBAR BGCOLOR AND TEXT COLOR CHANGE START */
+.skin-blue .main-sidebar{background: #efefef !important;}
+.skin-blue .sidebar a{color:#1F9B9E !important}
+.skin-blue .sidebar-menu>li:hover>a{}
+/*SIDEBAR BGCOLOR AND TEXT COLOR CHANGE END */
+
+/*SIDEBAR MENU BGCOLOR CHANGE START */
+.skin-blue .sidebar-menu>li>.treeview-menu{background:#efefef !Important;}
+.skin-blue .sidebar-menu>li.active{}
+.skin-blue .sidebar-menu>li.active>a{}
+.skin-blue .sidebar-menu .treeview-menu > li.active{background:#efefef !important}
+.skin-blue .sidebar-menu .treeview-menu > li.active a{color:#1F9B9E !important}
+.skin-blue .treeview-menu > li > a:hover{}
+.skin-blue .sidebar-menu>li:hover>a{}
+/*SIDEBAR MENU BGCOLOR CHANGE END */
+
+
+
+/*HEADING BACKGROUND COLOR CHANGE START*/
+.content-header .box-body >h1{background:#3C763D !important;}
+.content-header .box-body >h1:after{border-bottom: 37px solid #3C763D;    border-right: 20px solid transparent;content: "";display: inline-block;height: 0;position: absolute;right: -20px;top: 0;width: 0;}
+span.bg-title{display:none !important;}
+/*HEADING BACKGROUND COLOR CHANGE END*/
+
+/*RIGHTSIDE BUTTON COLOR CHANGE START*/
+.breadcrumb li a span.btn-block{}
+/*RIGHTSIDE BUTTON COLOR CHANGE END*/ 

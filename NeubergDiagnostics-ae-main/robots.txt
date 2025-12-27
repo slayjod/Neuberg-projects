@@ -1,0 +1,5 @@
+# robots.txt for https://www.neubergdiagnostics.ae/
+ 
+User-agent: *
+Allow: /
+Disallow: /admin/

@@ -1,0 +1,146 @@
+﻿label.error
+{
+	/*margin: 8px 0 0 0;*/
+	padding: 0;
+	height: 1%;
+	display: block;
+	color: #FF0000;
+	float:none;
+	width:185px;
+	font-weight:normal !important;
+}
+
+
+/*03-02-2017*/
+.nopad{
+	padding-left: 0;
+	padding-right: 0;
+}
+.map-section{
+	position: relative;
+}
+.vehicle-details {
+    background-color: #fff;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    padding: 15px 5px;
+	transition: all 0.5s ease;
+}
+.hide-detail.vehicle-details{
+	max-height: 52px;
+	overflow: hidden;
+	transition: all 0.5s ease;
+}
+.vehicle-details .select2{
+	width: 78%;
+}
+.vehicle-select span{
+	text-transform: uppercase;
+}
+.vehunique {
+    background-color: #CCCCCC;
+	border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    float: left;
+    font-weight: 600;
+    padding: 6px;
+    text-transform: uppercase;
+    width: 100%;
+}
+.vehicle-detail{
+    background-color: #ededed;
+    margin: 10px 0 0;
+    border-radius: 4px;
+}
+.detail-row{
+	padding: 6px 0;
+}
+.detail-caption{
+	font-size: 12px;
+	font-weight: 600;
+	position: relative;
+	text-transform: capitalize;
+}
+.detail-caption:after{
+	content: ":";
+	position: absolute;
+	right: 0;
+	top: 2px;
+}
+.detail-toggle span{
+	display: inline-block;
+	position: relative;
+	 height: 30px;
+    width: 30px;
+}
+.detail-toggle span:after {
+    background-color: #DC5A5A;
+    border-radius: 50%;
+    content: "\f107";
+    color: #fff;
+	cursor: pointer;
+    font-family: fontawesome;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+	transform: rotate(180deg);
+	transition: all 0.5s ease;
+    width: 30px;
+}
+.hide-detail .detail-toggle span:after{
+	background-color: #1F54A5;
+	transform: rotate(0deg);
+	transition: all 0.5s ease;
+}
+.vehlist-container{
+	max-height: 440px
+}
+.send-notification {
+    /* background-color: #f5f5f5;
+    padding: 12px 12px 10px;
+    position: absolute;
+    left: 36%;
+    bottom: 20px;
+    width: 34%; */
+	margin: 10px 0 0 0;
+}
+.send-notification textarea{
+	height: 64px;
+	resize: none;
+	width: 100%;
+}
+.send-notification input {
+    padding: 12px;
+    border: 0;
+    background-color: #17468E;
+    color: #fff;
+    font-weight: 600;
+    transition: all 0.5s ease;
+    text-transform: uppercase;
+    width: 130px;
+    word-break: break-word;
+    white-space: normal;
+}
+.send-notification input:hover{
+    background-color: #4B9624;
+    transition: all 0.5s ease;
+}
+
+.close-trig{
+	  background-color: #DC5A5A;
+    border-radius: 50%;
+    color: #fff;
+	cursor: pointer;
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+	transition: all 0.5s ease;
+    width: 30px;
+}

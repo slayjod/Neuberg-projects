@@ -1,0 +1,442 @@
+[22-Mar-2022 09:45:54 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:45:54 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:45:54 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:45:54 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:46:04 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:46:04 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:46:04 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:46:04 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:46:46 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:46:46 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:46:46 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:46:46 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:47:19 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:47:19 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:47:19 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:47:19 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:48:41 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:48:41 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:48:41 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:48:41 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:48:53 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:48:53 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:48:53 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:48:53 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:49:05 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:49:05 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:49:05 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:49:05 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:49:32 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:49:32 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:49:32 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:49:32 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:50:27 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:50:27 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:50:27 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:50:27 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:51:29 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:51:29 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 405
+[22-Mar-2022 09:51:29 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:51:29 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 430
+[22-Mar-2022 09:52:02 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 390
+[22-Mar-2022 09:52:02 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 390
+[22-Mar-2022 09:52:02 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 415
+[22-Mar-2022 09:52:02 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 415
+[22-Mar-2022 09:53:48 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:53:48 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:53:48 UTC] PHP Warning:  require_once(/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 311
+[22-Mar-2022 09:53:48 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/neubergdrajaysha/public_html/../../controllers/php-csrf.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 311
+[22-Mar-2022 09:55:51 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:55:51 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:56:07 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:56:07 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:22 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:22 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:38 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:38 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:42 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:42 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:44 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:44 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:47 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:47 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:58 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:57:58 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:59:10 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:59:10 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:59:44 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:59:44 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:59:47 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 09:59:47 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:02:53 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:02:53 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:03:32 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:03:32 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:03:42 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:03:42 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:05:39 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:05:39 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:05:40 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:05:40 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:05:52 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:05:52 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:06:14 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:06:14 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:06:30 UTC] PHP Warning:  include(includes/footer_landing.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 10:06:30 UTC] PHP Warning:  include(): Failed opening 'includes/footer_landing.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/index.php on line 286
+[22-Mar-2022 13:01:57 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 225
+[22-Mar-2022 13:01:57 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdrajaysha/public_html/datasubmit.php on line 236
+[22-Mar-2022 13:01:57 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdrajaysha/public_html/datasubmit.php on line 244
+[22-Mar-2022 13:02:01 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 253
+[22-Mar-2022 13:02:52 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 225
+[22-Mar-2022 13:02:52 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdrajaysha/public_html/datasubmit.php on line 236
+[22-Mar-2022 13:02:52 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdrajaysha/public_html/datasubmit.php on line 244
+[22-Mar-2022 13:02:53 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 253
+[22-Mar-2022 13:04:03 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 227
+[22-Mar-2022 13:04:03 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdrajaysha/public_html/datasubmit.php on line 238
+[22-Mar-2022 13:04:03 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdrajaysha/public_html/datasubmit.php on line 246
+[22-Mar-2022 13:04:04 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 255
+[22-Mar-2022 13:05:23 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 227
+[22-Mar-2022 13:05:23 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdrajaysha/public_html/datasubmit.php on line 238
+[22-Mar-2022 13:05:23 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdrajaysha/public_html/datasubmit.php on line 246
+[22-Mar-2022 13:05:25 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 255
+[22-Mar-2022 13:05:48 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 227
+[22-Mar-2022 13:05:48 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdrajaysha/public_html/datasubmit.php on line 238
+[22-Mar-2022 13:05:48 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdrajaysha/public_html/datasubmit.php on line 246
+[22-Mar-2022 13:05:49 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 255
+[22-Mar-2022 13:06:59 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 227
+[22-Mar-2022 13:06:59 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdrajaysha/public_html/datasubmit.php on line 238
+[22-Mar-2022 13:06:59 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdrajaysha/public_html/datasubmit.php on line 246
+[22-Mar-2022 13:07:00 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdrajaysha/public_html/datasubmit.php on line 255
+[22-Mar-2022 13:07:00 UTC] PHP Warning:  include(includes/top.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/thanks.php on line 1
+[22-Mar-2022 13:07:00 UTC] PHP Warning:  include(): Failed opening 'includes/top.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/thanks.php on line 1
+[22-Mar-2022 13:07:00 UTC] PHP Warning:  include(includes/header.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/thanks.php on line 3
+[22-Mar-2022 13:07:00 UTC] PHP Warning:  include(): Failed opening 'includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/thanks.php on line 3
+[22-Mar-2022 13:07:00 UTC] PHP Warning:  include(includes/footer.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/thanks.php on line 100
+[22-Mar-2022 13:07:00 UTC] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/thanks.php on line 100
+[22-Mar-2022 13:07:23 UTC] PHP Warning:  include(includes/top.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/thanks.php on line 1
+[22-Mar-2022 13:07:23 UTC] PHP Warning:  include(): Failed opening 'includes/top.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/thanks.php on line 1
+[22-Mar-2022 13:07:23 UTC] PHP Warning:  include(includes/header.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/thanks.php on line 3
+[22-Mar-2022 13:07:23 UTC] PHP Warning:  include(): Failed opening 'includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/thanks.php on line 3
+[22-Mar-2022 13:07:23 UTC] PHP Warning:  include(includes/footer.php): failed to open stream: No such file or directory in /home/neubergdrajaysha/public_html/thanks.php on line 100
+[22-Mar-2022 13:07:23 UTC] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/neubergdrajaysha/public_html/thanks.php on line 100
+[25-Apr-2022 12:45:14 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[25-Apr-2022 12:45:14 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[25-Apr-2022 12:45:14 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[25-Apr-2022 12:45:16 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[26-Apr-2022 11:05:12 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[26-Apr-2022 11:05:12 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[26-Apr-2022 11:05:12 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[26-Apr-2022 11:05:16 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[26-Apr-2022 11:08:14 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[26-Apr-2022 11:08:14 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[26-Apr-2022 11:08:14 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[26-Apr-2022 11:08:15 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[26-Apr-2022 11:34:26 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[26-Apr-2022 11:34:26 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[26-Apr-2022 11:34:26 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[26-Apr-2022 11:34:28 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[25-Jul-2022 12:50:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function base_url() in /home/neubergdiagae/public_html/labtest/index.php:556
+Stack trace:
+#0 {main}
+  thrown in /home/neubergdiagae/public_html/labtest/index.php on line 556
+[25-Jul-2022 12:50:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function base_url() in /home/neubergdiagae/public_html/labtest/index.php:556
+Stack trace:
+#0 {main}
+  thrown in /home/neubergdiagae/public_html/labtest/index.php on line 556
+[25-Jul-2022 12:51:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function base_url() in /home/neubergdiagae/public_html/labtest/index.php:556
+Stack trace:
+#0 {main}
+  thrown in /home/neubergdiagae/public_html/labtest/index.php on line 556
+[25-Jul-2022 12:53:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function base_url() in /home/neubergdiagae/public_html/labtest/index.php:556
+Stack trace:
+#0 {main}
+  thrown in /home/neubergdiagae/public_html/labtest/index.php on line 556
+[25-Jul-2022 12:55:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function base_url() in /home/neubergdiagae/public_html/labtest/index.php:556
+Stack trace:
+#0 {main}
+  thrown in /home/neubergdiagae/public_html/labtest/index.php on line 556
+[26-Jul-2022 07:44:32 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[26-Jul-2022 07:44:32 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[26-Jul-2022 07:44:32 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[26-Jul-2022 07:44:36 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[26-Jul-2022 07:51:13 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 07:51:13 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 07:51:13 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 07:51:15 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 07:53:29 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 07:53:29 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 07:53:29 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 07:53:30 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 08:04:45 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 08:04:45 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 08:04:45 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 08:04:46 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 08:05:08 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 08:05:08 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 08:05:08 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 08:05:09 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 08:07:31 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 08:07:31 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 08:07:31 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 08:07:33 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 08:07:56 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 08:07:56 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 08:07:56 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 08:07:59 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 08:08:32 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 08:08:32 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 08:08:32 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 08:08:33 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 08:12:32 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 08:12:32 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 08:12:32 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 08:12:33 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 08:24:56 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 08:24:56 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 08:24:56 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 08:24:57 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 08:25:33 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 08:25:33 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 08:25:33 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 08:25:35 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 09:10:36 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 09:10:36 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 09:10:36 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 09:10:37 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 09:10:37 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 09:10:37 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 09:10:37 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 09:10:38 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 09:11:23 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 09:11:23 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 09:11:23 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 09:11:24 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[26-Jul-2022 12:06:55 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[26-Jul-2022 12:06:55 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[26-Jul-2022 12:06:55 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[26-Jul-2022 12:06:56 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[29-Jul-2022 11:11:38 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 225
+[29-Jul-2022 11:11:38 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 236
+[29-Jul-2022 11:11:38 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 244
+[29-Jul-2022 11:11:39 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 253
+[02-Aug-2022 09:45:13 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[02-Aug-2022 09:45:13 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[02-Aug-2022 09:45:13 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[02-Aug-2022 09:45:17 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[06-Aug-2022 06:40:59 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[06-Aug-2022 06:40:59 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[06-Aug-2022 06:40:59 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[06-Aug-2022 06:41:00 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[07-Aug-2022 06:13:34 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[07-Aug-2022 06:13:34 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[07-Aug-2022 06:13:34 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[07-Aug-2022 06:13:37 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[08-Aug-2022 06:42:08 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[08-Aug-2022 06:42:08 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[08-Aug-2022 06:42:08 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[08-Aug-2022 06:42:12 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[22-Aug-2022 13:32:08 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[22-Aug-2022 13:32:08 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[22-Aug-2022 13:32:08 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[22-Aug-2022 13:32:10 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[29-Aug-2022 11:00:27 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[29-Aug-2022 11:00:27 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[29-Aug-2022 11:00:27 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[29-Aug-2022 11:00:31 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[08-Sep-2022 05:21:31 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[08-Sep-2022 05:21:31 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[08-Sep-2022 05:21:31 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[08-Sep-2022 05:21:33 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[08-Sep-2022 05:57:37 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[08-Sep-2022 05:57:37 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[08-Sep-2022 05:57:37 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[08-Sep-2022 05:57:38 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[08-Sep-2022 05:57:39 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[08-Sep-2022 05:57:39 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[08-Sep-2022 05:57:39 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[08-Sep-2022 05:57:40 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[09-Sep-2022 10:49:47 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[09-Sep-2022 10:49:47 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[09-Sep-2022 10:49:47 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[09-Sep-2022 10:49:51 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[13-Sep-2022 04:33:24 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[13-Sep-2022 04:33:24 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[13-Sep-2022 04:33:24 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[13-Sep-2022 04:33:27 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[13-Sep-2022 04:33:31 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[13-Sep-2022 04:33:31 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[13-Sep-2022 04:33:31 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[13-Sep-2022 04:33:33 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[13-Sep-2022 08:58:48 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[13-Sep-2022 08:58:48 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[13-Sep-2022 08:58:48 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[13-Sep-2022 08:58:50 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[15-Oct-2022 06:33:21 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[15-Oct-2022 06:33:21 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[15-Oct-2022 06:33:21 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[15-Oct-2022 06:33:22 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[11-Jan-2023 12:22:32 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[11-Jan-2023 12:22:32 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[11-Jan-2023 12:22:32 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[11-Jan-2023 12:22:36 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[16-Mar-2023 08:52:30 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[16-Mar-2023 08:52:30 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[16-Mar-2023 08:52:30 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[16-Mar-2023 08:52:34 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[16-Mar-2023 08:52:34 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[16-Mar-2023 08:52:34 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[16-Mar-2023 08:52:34 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[16-Mar-2023 08:52:36 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[11-Apr-2023 06:27:18 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[11-Apr-2023 06:27:18 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[11-Apr-2023 06:27:18 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[11-Apr-2023 06:27:19 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[18-Apr-2023 06:21:58 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[18-Apr-2023 06:21:58 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[18-Apr-2023 06:21:58 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[18-Apr-2023 06:22:00 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[12-Jun-2023 13:30:03 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[12-Jun-2023 13:30:03 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[12-Jun-2023 13:30:03 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[12-Jun-2023 13:30:07 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[12-Jun-2023 13:30:32 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[12-Jun-2023 13:30:32 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[12-Jun-2023 13:30:32 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[12-Jun-2023 13:30:34 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[12-Jul-2023 17:28:29 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[12-Jul-2023 17:28:29 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[12-Jul-2023 17:28:29 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[12-Jul-2023 17:28:33 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[10-Jun-2024 20:19:51 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[10-Jun-2024 20:19:51 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[10-Jun-2024 20:19:51 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[10-Jun-2024 20:19:51 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[18-Jul-2024 08:10:37 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[18-Jul-2024 08:10:37 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[18-Jul-2024 08:10:37 UTC] PHP Warnin[12-Nov-2024 12:49:16 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[12-Nov-2024 12:49:16 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[12-Nov-2024 12:49:16 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[12-Nov-2024 12:49:16 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[12-Nov-2024 12:49:16 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[12-Nov-2024 12:49:34 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[12-Nov-2024 12:49:34 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[12-Nov-2024 12:49:34 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[12-Nov-2024 12:49:34 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[12-Nov-2024 12:49:34 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[30-Nov-2024 14:24:20 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[30-Nov-2024 14:24:20 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[30-Nov-2024 14:24:20 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[30-Nov-2024 14:24:20 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[30-Nov-2024 14:24:30 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[30-Nov-2024 14:24:30 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[30-Nov-2024 14:24:30 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[30-Nov-2024 14:24:30 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[30-Nov-2024 14:24:35 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[30-Nov-2024 14:24:35 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[30-Nov-2024 14:24:35 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[30-Nov-2024 14:24:35 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[30-Nov-2024 14:[01-Feb-2025 06:43:02 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[01-Feb-2025 06:43:02 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[01-Feb-2025 06:43:02 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[01-Feb-2025 06:43:02 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[01-Feb-2025 06:43:02 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[01-Feb-2025 06:43:09 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[01-Feb-2025 06:43:09 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[01-Feb-2025 06:43:09 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[01-Feb-2025 06:43:09 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[01-Feb-2025 06:43:09 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[01-Feb-2025 06:43:13 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[01-Feb-2025 06:43:13 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[01-Feb-2025 06:43:13 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[01-Feb-2025 06:43:13 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[01-Feb-2025 06:43:13 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[04-Feb-2025 18:35:53 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[04-Feb-2025 18:35:53 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[04-Feb-2025 18:35:53 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[04-Feb-2025 18:35:53 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[20-Feb-2025 16:09:03 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[20-Feb-2025 16:09:03 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/data[27-Mar-2025 02:48:09 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[27-Mar-2025 02:48:09 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[27-Mar-2025 02:48:09 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[27-Mar-2025 02:48:09 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[27-Mar-2025 02:48:09 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[27-Mar-2025 02:49:33 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[27-Mar-2025 02:49:33 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[27-Mar-2025 02:49:33 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[27-Mar-2025 02:49:33 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[27-Mar-2025 02:49:33 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[15-Apr-2025 23:28:00 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[15-Apr-2025 23:28:00 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[15-Apr-2025 23:28:00 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[15-Apr-2025 23:28:00 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[15-Apr-2025 23:28:00 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[02-May-2025 02:43:01 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[02-May-2025 02:43:01 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[02-May-2025 02:43:01 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[02-May-2025 02:43:01 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[02-May-2025 02:43:01 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[02-May-2025 02:43:06 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[02-May-2025 02:43:06 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[02-May-2025 02:43:06 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[02-May-2025 02:43:06 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[02-May-2025 02:43:06 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[14-May-2025 13:01:24 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[14-May-2025 13:01:24 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[14-May-2025 13:01:24 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[14-May-2025 13:01:24 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[14-May-2025 13:01:24 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[27-Jul-2025 16:21:48 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[27-Jul-2025 16:21:48 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[27-Jul-2025 16:21:48 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[27-Jul-2025 16:21:48 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[27-Jul-2025 16:21:48 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[25-Sep-2025 18:58:04 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[25-Sep-2025 18:58:04 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[25-Sep-2025 18:58:04 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[25-Sep-2025 18:58:04 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[25-Sep-2025 18:58:04 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[11-Oct-2025 20:17:31 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[11-Oct-2025 20:17:31 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[11-Oct-2025 20:17:31 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[11-Oct-2025 20:17:31 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[11-Oct-2025 20:17:31 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[11-Oct-2025 20:17:57 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[11-Oct-2025 20:17:57 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[11-Oct-2025 20:17:57 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[11-Oct-2025 20:17:57 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[11-Oct-2025 20:17:57 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[11-Oct-2025 20:18:07 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[11-Oct-2025 20:18:08 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[11-Oct-2025 20:18:08 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[11-Oct-2025 20:18:08 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[11-Oct-2025 20:18:08 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[20-Oct-2025 12:58:34 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[20-Oct-2025 12:58:34 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[20-Oct-2025 12:58:34 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[20-Oct-2025 12:58:34 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[20-Oct-2025 12:58:34 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254
+[20-Oct-2025 12:58:39 UTC] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed in /home/neubergdiagae/public_html/labtest/class.smtp.php on line 368
+[20-Oct-2025 12:58:39 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 226
+[20-Oct-2025 12:58:39 UTC] PHP Warning:  array_merge(): Argument #1 is not an array in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 237
+[20-Oct-2025 12:58:39 UTC] PHP Warning:  curl_setopt(): You must pass either an object or an array with the CURLOPT_HTTPHEADER argument in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 245
+[20-Oct-2025 12:58:39 UTC] PHP Warning:  curl_error() expects parameter 1 to be resource, null given in /home/neubergdiagae/public_html/labtest/datasubmit.php on line 254

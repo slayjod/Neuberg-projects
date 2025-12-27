@@ -1,0 +1,15 @@
+html { 
+  color: #333;
+  font-family: sans-serif;
+  font-size: 16pt;
+  font-weight: 100;
+  line-height: 1.5em;
+}
+h1, h2 { text-align:center; }
+h2 { font-size:1.2em; margin-top:20px; margin-bottom:10px; }
+.hot { color:#ec1e1e; }
+.demo-wrapper { height:1000px; background:rgba(0,0,0,.03); border:3px solid black; }
+.heatmap { width:1000px; height:1000px; }
+
+.breadcrumb-trail { margin-bottom:10px;}
+.contentarea{font-size:12px !important;}

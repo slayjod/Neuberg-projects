@@ -1,0 +1,18 @@
+# Ignore the ~demo folder
+~demo/
+
+# Ignore temporary/editor files
+*.log
+*.tmp
+*.swp
+
+# Ignore node_modules (if using Node.js)
+node_modules/
+
+# Ignore Python cache (if Python project)
+__pycache__/
+
+# Ignore build artifacts
+dist/
+build/
+

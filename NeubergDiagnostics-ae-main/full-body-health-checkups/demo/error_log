@@ -1,0 +1,2 @@
+[24-Sep-2025 07:15:27 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'u131241789_minerva_user'@'localhost' (using password: YES) in /home/neubergdiagae/public_html/full-body-health-checkups/enquiry.php on line 150
+[24-Sep-2025 07:16:19 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'u131241789_minerva_user'@'localhost' (using password: YES) in /home/neubergdiagae/public_html/full-body-health-checkups/enquiry.php on line 150

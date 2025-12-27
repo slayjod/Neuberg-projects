@@ -1,0 +1,438 @@
+/*neubergiona*/
+.navigation-section li a{
+  color: #55515a;
+  text-decoration: none;
+  font-size: 16px;
+  text-transform: capitalize;
+  transition: all 0.5s ease;
+}
+.navigation-section li.active a, .navigation-section li a:focus{
+  color: #552787;
+  transition: all 0.5s ease;
+}
+.navigation-section li a:hover{
+  color: #f79533;
+  transition: all 0.5s ease;
+}
+.neubergiona-page .navigation-section {
+    text-align: center;
+    background-color: #ffffff75;
+    position: absolute;
+    bottom: 0;
+    z-index: 99;
+    left: 0;
+    width: 100%;
+}
+.navigation-section li{
+  padding: 0 15px;
+}
+.navigation-section ul{
+  margin: 0;
+  padding: 20px 0;
+}
+.banner-section{
+	position:relative;
+}
+.bannerimg-section {
+    position: absolute;
+    top: 38%;
+    left: 0;
+    width: 100%;
+}
+.bannerimg-wraper{
+	max-width: 50%;
+}
+.blackfont-title {
+    font-size: 30px;
+	font-family: 'Maven-black';
+    margin-bottom: 15px;
+    line-height: 34px;
+}
+.bold-title{
+    font-size: 22px;
+	font-family: 'Maven-Bold';
+    margin-bottom: 15px;
+    line-height: 34px;
+}
+.dark-title {
+    font-size: 18px;
+    font-family: 'Maven-Bold';
+    margin: 25px 0 15px;
+    line-height: 24px;
+}
+.text-pink{
+  color: #68489d;
+}
+.ionaimg-wraper {
+    margin: 30px 0 0;
+    float: left;
+    width: 100%;
+}
+.ionaabt-section{
+	padding: 50px 0;
+}
+.ionaabt-section .common-content, .ionaabt-section .common-content p {
+    font-size: 21px;
+    color: #4b4750;
+    line-height: 32px;
+}
+.ionadetails-single{
+	margin: 20px 0;
+}
+.common-content ul{
+	padding-left: 20px;
+	
+}
+.neubergiona-page .common-content ul li {
+    list-style: none;
+    margin-bottom: 10px;
+    background-image: url(../images/ionadisc.png);
+    background-repeat: no-repeat;
+    background-position: left 10px;
+    background-size: auto;
+    padding: 0 18px; 
+}
+.splitul-wraper li{
+	width: 50%;
+	float:left;
+	padding-right: 30px;
+}
+.splitul-wraper li:last-child {
+    width: 100%;
+    float: left;
+    padding-right: 35%;
+}
+.ionatestbg {
+    padding-left: 100px;
+    background-image: url(../images/ionabg.jpg);
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: auto 95%;
+}
+.videoicon-wraper{
+	position: absolute;
+	top:calc(50% - 40px);
+	left: 0;
+	width: 100%;
+	text-align: center;
+}
+.videoicon {
+    width: 80px;
+    height: 80px;
+    display: inline-block;
+    position: relative;
+}
+.videoicon:before, .videoicon:after{
+	position: absolute;
+	content:"";
+	left:0;
+	width: 100%;
+	height: 100%;
+	
+}
+.videoicon:before{
+	background-image: url(../images/ionavidicon.png);
+    background-repeat: no-repeat;
+    background-position: left top;
+	background-size: 100% 100%;
+	transition: all 0.5s ease;
+}
+.videoicon:after{
+	background-image: url(../images/ionavidicon-play.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+	background-size: auto;
+	transition: all 0.5s ease;
+}
+.videolink {
+    position: relative;
+    display: block;
+}
+.videolink:hover .videoicon:before{
+	transform: rotate(70deg);
+	transition: all 0.5s ease;
+}
+.videolink:hover .videoicon:after{
+	transform: translateX(25px);
+	transition: all 0.5s ease .3s;
+}
+.aboutpremaitha-section{
+    padding: 50px 0;
+    background-color: #ebf3fa;
+}
+.gallery-section{
+	    padding: 50px 0;
+}
+.gallerysingle{
+	position: relative;
+	padding: 0 8px;
+}
+.gallerysingle .galleryicon {
+    position: absolute;
+    z-index: 99;
+    width: 40px;
+    height: 40px;
+    left: calc(50% - 20px);
+    top: calc(50% - 20px);
+	opacity: 0;
+}
+.gallerysingle-inner:hover .galleryicon {
+	transition: all 0.5s ease;
+   opacity: 1;
+}
+.gallerysingle .videoicon:after {
+    background-size: 14px;
+}
+.gallerysingle-inner {
+    position: relative;
+    display: block;
+}
+.gallerysingle-inner:after{
+	background-color: #00000000;
+	position: absolute;
+	content:"";
+	left:0;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	transition: all 0.5s ease;
+}
+.gallerysingle-inner:hover:after{
+	background-color: #00000070;
+	transition: all 0.5s ease;
+}
+.gallery-slider{
+	padding: 20px 0;
+}
+.gallery-section .owl-nav .owl-next, .gallery-section .owl-nav .owl-prev {
+    background-color: #8db1d0;
+    border-radius: 50%;
+    line-height: 35px;
+    color: #fff;
+	transition: all 0.5s ease;
+}
+.gallery-section .owl-nav .owl-next:hover, .gallery-section .owl-nav .owl-prev:hover {
+    background-color: #b4cfe6;
+	transition: all 0.5s ease;
+}
+.brsingle-inner {
+    background-color: #fff;
+    border: 1px solid #ededed;
+    text-align: center;
+    box-shadow: 5px 8px 16px -6px #00000054;
+    padding: 40px;
+    width: 100%;
+    display: block;
+	transition: all 0.5s ease;
+}
+.brsingle-inner:hover {
+    transform: scale(1.04);
+	transition: all 0.3s ease;
+}
+.brsingle-inner span {
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 20px;
+	padding: 0 5px;
+}
+.brochures-single{
+	float: left;
+	width: 50%;
+	padding: 0 12px;
+}
+.brochure-section{
+	padding: 50px 0;
+}
+.brochures-list {
+    margin-top: 30px;
+    float: left;
+    width: 100%;
+}
+button.close {
+    color: #fff;
+    display: inline-block;
+    font-size: 18px;
+    line-height: 21px;
+    float: none;
+    opacity: 0.95;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #ff0000;
+    top: -15px;
+    text-align: center;
+    outline: 0;
+    position: absolute;
+    right: -15px;
+    z-index: 99;
+}
+.video-modal .modal-dialog {
+    margin: 20vh auto;
+}
+.video-modal iframe {
+    margin-bottom: -15px;
+}
+.video-modal .modal-body {
+    padding: 0;
+}
+.common-btn {
+    padding: 8px 30px;
+    color: #605b65;
+    border-radius: 30px;
+    display: inline-block;
+    border: 1px solid #cec7d2;
+    font-size: 16px;
+    font-family: 'Maven-medium';
+    transition: all 0.5s ease;
+    outline: 0;
+    background: transparent;
+}
+.common-btn:hover, .common-btn:focus{
+    background: #5d2d92;
+    color: #fff;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    transition: all ease-in 0.5s;
+}
+.ionaenquiry-wraper {
+    background-color: #fff;
+    text-align: left;
+    box-shadow: 5px 8px 16px -6px #00000054;
+    display: block;
+    transition: all 0.5s ease;
+    float: left;
+    width: 100%;
+    margin-top: 30px;
+}
+.enqcall-icon {
+    background: linear-gradient(20deg, #f79522c4, #5d2d92);
+    color: #fff;
+    padding: 45px 15px;
+    font-size: 38px;
+    width: 20%;
+    float: left;
+    text-align: center;
+}
+
+
+.enqcall-detail {
+    padding: 35px 40px;
+    width: 80%;
+    float: left;
+    display: inline-block;
+}
+.enqtitle{
+    font-size: 20px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+.enqcall-detail p{
+	margin-bottom: 5px;
+}
+.enqcall-detail p a{
+	font-size: 18px;
+}
+
+@media screen and (max-width: 767px){
+.ionatestbg {
+    padding-left: 15px;
+    background-image: none;
+}
+.videoicon:after {
+    background-size: 14px;
+}
+.videoicon {
+    width: 40px;
+    height: 40px;
+}
+.videoicon-wraper {
+    top: calc(50% - 20px);
+}
+.blackfont-title {
+    font-size: 24px;
+    line-height: 24px;
+}
+.brochures-single {
+    margin-bottom: 20px;
+	 width: 100%;
+}
+.brsingle-inner {
+    padding: 20px;
+   transition: all 0.5s ease;
+}
+.gallery-section .owl-next{
+	right: -10px;
+}
+.gallery-section .owl-prev{
+	left: -10px;
+}
+.brochure-section {
+    padding: 30px 0;
+}
+.splitul-wraper li {
+    width: 100%;
+    padding-right: 15px;
+}
+.common-content ul {
+    padding-left: 0;
+}
+.aboutpremaitha-section {
+    padding: 30px 0;
+}
+body a.common-btn {
+    padding: 6px 15px;
+    font-size: 13px;
+}
+.bannerimg-wraper {
+    max-width: 60%;
+}
+.bannerimg-section {
+    top: 20%;
+}
+.ionaabt-section .common-content, .ionaabt-section .common-content p {
+    font-size: 16px;
+    line-height: 24px;
+}
+.ionaabt-section {
+    padding: 30px 0;
+}
+body .neubergiona-page .navigation-section li a {
+    font-size: 10px;
+}
+.neubergiona-page .navigation-section {
+    background-color: #ffffffb8;
+}
+.bold-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+    line-height: 24px;
+}
+}
+@media screen and (min-width: 600px) and (max-width: 767px){
+	body .neubergiona-page .navigation-section li a {
+    font-size: 14px;
+}
+}
+@media screen and (min-width: 768px) and (max-width: 1024px){
+.gallery-section .owl-next{
+	right: -10px;
+}
+.gallery-section .owl-prev{
+	left: -10px;
+}
+}
+@media screen and (min-width: 768px) and (max-width: 1024px) and (orientation: portrait){
+	.bannerimg-section {
+    top: 20%;
+}
+.bannerimg-wraper {
+    max-width: 60%;
+}
+}
+@media screen and (min-width: 768px) and (max-width: 1024px) and (orientation: landscape){
+	.splitul-wraper li {
+    width: 100%;
+}
+}
+/*neubergiona end*/

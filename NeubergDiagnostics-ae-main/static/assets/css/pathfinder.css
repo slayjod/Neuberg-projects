@@ -1,0 +1,1107 @@
+@charset "UTF-8";
+.customabt-title {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.conference-wraper sup {
+    font-family: 'Maven-Regular';
+}
+
+.page_pathfinder .banner-wraper:before {
+    display: none;
+}
+
+.bold-title {
+    font-family: 'Maven-Bold';
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.behindPF-section {
+    padding: 100px 0 80px;
+    background-image: url(../images/pathfinder/bpf-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.lookback-section {
+    padding: 80px 0;
+}
+
+.page_pathfinder .common-content,
+.page_pathfinder .common-content p {
+    font-size: 18px;
+}
+
+.black-font {
+    font-family: 'Maven-black';
+}
+
+.venuetitle {
+    font-size: 50px;
+    line-height: 45px;
+    margin-bottom: 35px;
+}
+
+.venuetitle-caption {
+    font-size: 26px;
+    line-height: 26px;
+}
+
+.venue-section {
+    padding: 90px 0 60px;
+    background-color: #68489d;
+    position: relative;
+}
+
+.venuedetails-single {
+    float: left;
+    width: 20%;
+    text-align: left;
+    border-left: 3px solid #f79533;
+    padding: 0 25px 0 10px;
+    font-size: 16px;
+    max-height: 62px;
+    line-height: 22px;
+    min-height: 62px;
+}
+
+.venuedetails {
+    margin-top: 25px;
+}
+
+.venue-viewmore {
+    position: absolute;
+    bottom: -18px;
+    z-index: 99;
+    left: 0;
+}
+
+.knowmore-white.common-btn {
+    border: 1px solid #5d2d92;
+    background: #ffffff;
+    color: #5d2d92;
+    position: relative;
+}
+
+.knowmore-white.common-btn:hover {
+    background: #5d2d92;
+    color: #fff;
+    transition: all 0.4s ease;
+}
+
+.knowmore-white.common-btn span {
+    margin: 0;
+}
+
+.showless {
+    position: absolute;
+    opacity: 0;
+    left: 0;
+    top: calc(50% - 12px);
+    width: 100%;
+}
+
+.active .showless {
+    opacity: 1;
+    transition: all 0.4s ease;
+}
+
+.showmore {
+    opacity: 1;
+    transition: all 0.4s ease;
+}
+
+.active .showmore {
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.pathfinder-registration {
+    padding: 80px 0 50px;
+}
+
+.pathfinder-registration .login_form_container {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+textarea.form-control {
+    resize: none;
+}
+
+.team-section {
+    padding: 80px 0;
+}
+
+
+.pfname {
+    font-family: 'Maven-Bold';
+    color: #4b4750;
+    font-size: 18px;
+}
+
+.pfdesignation {
+    color: #4b4750;
+    font-size: 18px;
+}
+
+.coreteam-wraper {
+    margin-top: 30px;
+}
+
+.noncore-teamwraper .pfteam-single {
+    width: 20%;
+    float: left;
+    margin-bottom: 25px;
+}
+
+.pfteam-inner img {
+    margin: 6px 0;
+    height: 140px;
+}
+
+.noncore-teamwraper {
+    margin-top: 50px;
+}
+
+.agendalink {
+    font-size: 50px;
+}
+
+.agendasingle-detail {
+    font-size: 18px;
+    margin-bottom: 20px;
+    position: relative;
+    margin-top: -5px;
+}
+
+.agendasingle-inner {
+    position: relative;
+    margin-bottom: 10px;
+    float: left;
+    width: 100%;
+}
+
+.agendasingle-inner:before {
+    position: absolute;
+    content: "";
+    left: -30px;
+    top: 0;
+    width: 6px;
+    height: 18px;
+    background-color: #f79533;
+}
+
+.agendasingle-detail p {
+    margin-bottom: 5px;
+}
+
+.agendasingle-detail p:last-child {
+    margin-bottom: 0;
+}
+
+.agendasection {
+    background-color: #fef4ea;
+    padding: 70px 0;
+}
+
+.agendasingle-side {
+    padding: 0 30px;
+    border-left: 1px solid #dad1cb;
+}
+
+.agendasingle-wraper {
+    margin-top: 50px;
+}
+
+.agendawrap-container {
+    margin: 30px 0 10px;
+}
+
+.page_pathfinder .blackfont-title {
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.custombtn-cont {
+    margin-top: 15px;
+}
+
+.page_pathfinder .blackfont-title span {
+    padding: 0 50px;
+    background-color: #fff;
+    z-index: 99;
+    position: relative;
+	    display: inline-block;	
+}
+
+.page_pathfinder .blackfont-title:before {
+    content: "";
+    position: absolute;
+    width: 80%;
+    left: 10%;
+    background-color: #dcdcdc;
+    height: 1px;
+    top: calc(60% - 1px);
+}
+
+.page_pathfinder .noborder.blackfont-title:before {
+    display: none;
+}
+
+.page_pathfinder .agendasection .blackfont-title span {
+    background-color: #fef4ea;
+}
+
+.page_pathfinder .venue-section .blackfont-title span {
+    background-color: #68489d;
+}
+
+.page_pathfinder .behindPF-section .blackfont-title span {
+    background-color: #7361b3;
+    border-radius: 50px;
+}
+
+.conf-section {
+    padding: 80px 80px 70px;
+}
+
+.conference-wraper {
+    border: 1px solid #dcdcdc;
+    padding: 0;
+    border-top: 0;
+    padding-bottom: 30px;
+}
+
+.page_pathfinder .conference-wraper .blackfont-title span {
+    top: -18px;
+}
+
+.page_pathfinder .conference-wraper .blackfont-title:before {
+    width: 100%;
+    left: 0;
+    top: 0;
+}
+
+.conference-wraper .lightext {
+    opacity: 0.5;
+}
+
+.conference-wraper .font-black {
+    font-size: 35px;
+}
+
+.conference-wraper p {
+    font-size: 24px;
+    padding: 0 20px;
+}
+
+.page_pathfinder .conference-wraper .blackfont-title {
+    margin-bottom: 15px;
+    font-family: 'Maven-medium';
+}
+
+.togglesection {
+    display: none;
+	    margin-top: 50px;
+}
+
+.show .togglesection {
+    display: block;
+}
+
+.page_pathfinder .btns-submit:hover {
+    background-color: #f79533;
+    transition: all 0.4s ease;
+}
+
+.agendaarrow {
+    display: inline-block;
+    border: 1px solid #5527879c;
+    width: 40px;
+    height: 40px;
+    vertical-align: middle;
+    line-height: 40px;
+    border-radius: 50%;
+    font-size: 25px;
+    color: #552787de;
+    margin: 0 6px;
+    margin-top: -4px;
+}
+
+.agendaarrow i {
+    transition: all 0.5s ease;
+}
+
+.active .agendaarrow i {
+    transform: rotate(180deg);
+    transition: all 0.5s ease;
+}
+
+.venuelocation {
+    line-height: 32px;
+    font-size: 30px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.agendasingle-detail.agendasmall-title {
+    margin-bottom: 15px;
+    margin-top: 25px;
+    max-width: 90%;
+}
+
+.lookback-wraper {
+    margin-top: 30px;
+}
+
+.lookback-single {
+    padding: 0 7px;
+}
+
+.lookback-wraper .owl-nav div {
+    border: 1px solid #8c8b8b20;
+    color: #4a4a4a90;
+    line-height: 32px;
+    border-radius: 50%;
+    transition: all 0.5s ease;
+    background: #fff;
+}
+
+.lookback-wraper .owl-next:hover {
+    border: 1px solid #8c8b8ba8;
+    color: #4a4a4a;
+    transition: all 0.5s ease;
+}
+
+.lookback-wraper .owl-prev:hover {
+    border: 1px solid #8c8b8ba8;
+    color: #4a4a4a;
+    transition: all 0.5s ease;
+}
+
+.rsvp-section {
+    padding: 50px 0;
+    background-color: #ebf3fa;
+}
+
+.rsvp-section .ionaenquiry-wraper {
+    background-color: #fff;
+    text-align: left;
+    box-shadow: 5px 8px 16px -6px #00000054;
+    display: block;
+    transition: all 0.5s ease;
+    float: left;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.rsvp-section .enqcall-icon {
+    background: linear-gradient(20deg, #f79522c4, #5d2d92);
+    color: #fff;
+    padding: 45px 15px;
+    font-size: 38px;
+    width: 20%;
+    float: left;
+    text-align: center;
+}
+
+.enqcall-icon {
+    background: linear-gradient(20deg, #f79522c4, #5d2d92);
+    color: #fff;
+    padding: 45px 15px;
+    font-size: 38px;
+    width: 20%;
+    float: left;
+    text-align: center;
+}
+
+.rsvp-section .enqcall-detail {
+    padding: 12px 40px;
+    width: 80%;
+    float: left;
+    display: inline-block;
+}
+
+.rsvp-section .enqtitle {
+    font-size: 20px;
+    margin-bottom: 2px;
+    font-weight: 600;
+}
+
+.page_pathfinder .rsvp-section .blackfont-title span {
+    background-color: #ebf3fa;
+}
+
+@media screen and (max-width:767px) {
+    .page_pathfinder .blackfont-title {
+        font-size: 22px;
+    }
+    body .sponsor-title {
+        border-right: none;
+        text-align: center;
+    }
+    .sponsors-section .sponsorinner img {
+        display: block;
+    }
+    .sponsors-section .sponsorinner {
+        display: block;
+        min-height: auto;
+        line-height: normal;
+    }
+    .sponsorinner:not(:last-child):after {
+        display: none;
+    }
+    .sponsors-section .black-title {
+        font-size: 20px;
+        line-height: 20px;
+        padding: 20px 0;
+    }
+    .sponsor-single {
+        margin-bottom: 15px;
+    }
+    .sponsor-single:last-child {
+        margin-bottom: 0;
+    }
+    body .sponsors-section {
+        padding: 30px 0;
+    }
+    body.page_pathfinder .sponsors-section .blackfont-title {
+        margin-bottom: 25px;
+    }
+    .pathheader .linkimage {
+        padding: 5px;
+    }
+    .pathfinder-navigation {
+        display: none;
+    }
+    body .pathheader .linkcontent {
+        padding: 4px;
+        font-size: 8px;
+        line-height: 10px;
+    }
+    body .pathheader {
+        top: 53px;
+        max-width: 80px;
+    }
+    .pathfinder-register {
+        display: none;
+    }
+    .lookback-wraper .owl-next {
+        right: -22px;
+    }
+    .lookback-wraper .owl-prev {
+        left: -22px;
+    }
+    .page_pathfinder .sponsors-section div.blackfont-title {
+        margin-bottom: 10px;
+        font-size: 20px;
+    }
+    .venuetitle {
+        font-size: 22px;
+        line-height: 25px;
+        margin-bottom: 0;
+    }
+    .venuetitle-caption {
+        font-size: 17px;
+        line-height: 20px;
+    }
+    .venuelocation {
+        line-height: 32px;
+        font-size: 16px;
+        margin-bottom: 18px;
+        display: block;
+    }
+    .venuedetails-single {
+        width: 100%;
+        padding: 0 15px 0 10px;
+        min-height: auto;
+        margin-bottom: 15px;
+    }
+    .page_pathfinder .blackfont-title:before {
+        width: 100%;
+        left: 0;
+    }
+    .page_pathfinder .blackfont-title span {
+        padding: 0 15px;
+    }
+    .page_pathfinder .bold-title {
+        font-size: 15px;
+        line-height: 20px;
+    }
+    .behindPF-section,
+    .venue-section,
+    .lookback-section,
+    .pathfinder-registration {
+        padding: 40px 0;
+    }
+    .conf-section {
+    padding: 60px 0;
+}
+    .conference-wraper .font-black {
+        font-size: 16px;
+        margin: 15px 0;
+    }
+    .conference-wraper p {
+        font-size: 17px;
+        padding: 0 15px;
+        line-height: 24px;
+    }
+    .conference-wraper p br {
+        display: none;
+    }
+    .page_pathfinder .conference-wraper .blackfont-title {
+        margin-bottom: 5px;
+    }
+    .pfteam-inner {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+    .pfteam-inner img {
+        margin: 6px auto;
+        height: 140px;
+    }
+    .custombtn-cont {
+        margin-top: 0;
+    }
+    .custombtn-cont.p-t-20 {
+        padding-top: 5px;
+    }
+    .agendalink {
+        font-size: 26px;
+    }
+    .agendasection {
+        padding: 40px 0;
+    }
+    .agendawrap-container {
+        margin: 20px 0 0;
+    }
+    .pathfinder-registration .login_form_container {
+        max-width: 100%;
+    }
+    .team-section {
+        padding: 50px 0;
+    }
+    .noncore-teamwraper .pfteam-single {
+        width: 50%;
+    }
+    .pfname {
+        font-size: 15px;
+    }
+    .noncore-teamwraper {
+        margin-top: 20px;
+    }
+    .coreteam-wraper {
+        margin-top: 20px;
+    }
+}
+
+@media screen and (min-width:600px) and (max-width:767px) {
+    body .pathheader {
+        top: 68px;
+        max-width: 150px;
+    }
+    .lookback-wraper .owl-next {
+        right: -22px;
+    }
+    .lookback-wraper .owl-prev {
+        left: -22px;
+    }
+    body.innerPage .page_pathfinder .navigation-section li a {
+        font-size: 14px;
+    }
+    body.innerPage .page_pathfinder .navigation-section li {
+        padding: 0 12px;
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+    .page_pathfinder .sponsorinner {
+        max-width: 280px;
+    }
+    body .navigation-section li {
+        padding: 0 10px 0 5px;
+    }
+    body .pathheader .linkcontent {
+        padding: 5px;
+        font-size: 12px;
+    }
+    body .pathfinder-navcontent {
+        font-size: 16px;
+    }
+    body .pathfinder-navcontent .white-btn {
+        padding: 10px;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+    body .pathheader {
+        top: 68px;
+        max-width: 180px;
+    }
+    body .pathfinder-register {
+        bottom: 50px;
+    }
+    .lookback-wraper .owl-next {
+        right: -22px;
+    }
+    .lookback-wraper .owl-prev {
+        left: -22px;
+    }
+    .venuetitle {
+        font-size: 60px;
+    }
+    .conf-section {
+        padding: 100px 15px;
+    }
+    .pfteam-inner {
+        text-align: center;
+    }
+    .pfteam-inner img {
+        margin: 6px auto;
+        height: 140px;
+    }
+    .noncore-teamwraper .pfteam-single {
+        width: 25%;
+        float: left;
+    }
+    .custombtn-cont {
+        margin-top: 10px;
+    }
+    .agendawrap-container {
+        padding: 0 35px !important;
+    }
+}
+
+.pathfinder-register {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    bottom: 150px;
+    text-align: center;
+    z-index: 999;
+    transition: all 0.5s ease;
+}
+
+.pathfinder-register .white-btn {
+    background-color: #f79522;
+    padding: 12px 40px;
+    color: #ffffff;
+    border: none;
+    font-size: 20px;
+    font-family: 'Maven-medium';
+    transition: all 0.5s ease;
+    text-transform: uppercase;
+    position: relative;
+    z-index: 9;
+}
+
+.pathfinder-register .white-btn:hover {
+    background-color: #5c2e91;
+    border: none;
+}
+
+.fixmenu .pathfinder-register {
+    position: fixed;
+    bottom: 30px;
+    transition: all 0.5s ease 0.2s;
+}
+
+.hideregister.fixmenu .pathfinder-register {
+    bottom: -200px;
+    transition: all 0.7s ease;
+}
+
+.pathfinder-register:after {
+    content: "";
+    bottom: -70%;
+    height: 350%;
+    background: linear-gradient(180deg, #00000000, #00000060);
+    position: fixed;
+    left: 0;
+    width: 100%;
+    background-position: bottom;
+    visibility: hidden;
+    transition: all 0.5s ease;
+    opacity: 0;
+}
+
+.fixmenu .pathfinder-register:after {
+    position: absolute;
+    visibility: visible;
+    opacity: 1;
+    transition: all 0.5s ease 0.8s;
+}
+
+.registernow {
+    padding: 4px 15px;
+    background: #f79522;
+    color: #fff;
+    font-size: 13px;
+    text-transform: uppercase;
+    font-family: 'Maven-medium';
+}
+
+.navigation-section li a.registernow {
+    padding: 4px 15px;
+    background: #f79522;
+    color: #fff;
+    font-size: 13px;
+    text-transform: uppercase;
+    font-family: 'Maven-medium';
+}
+
+.navigation-section li a.registernow:hover {
+    background-color: #5c2e91;
+    transition: all 0.5s ease;
+}
+
+.page_pathfinder .btns-submit {
+    background-color: #f79533;
+    transition: all 0.4s ease;
+}
+
+.page_pathfinder .btns-submit:hover {
+    background-color: #552787;
+    transition: all 0.4s ease;
+}
+
+.page_pathfinder .select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #4b4750;
+    line-height: 50px;
+}
+
+.page_pathfinder .select2-container--default .select2-selection--single {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 0;
+    height: 50px;
+    outline: 0;
+}
+
+.page_pathfinder .select2 {
+    width: 100% !important;
+}
+
+.page_pathfinder .select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 50px;
+}
+
+.pathfinder-register .white-btn span {
+    margin-right: 10px;
+}
+
+
+/**/
+
+.pathfinder-page .pathfinder-navigation {
+    display: none;
+}
+
+.pathfinder-navigation {
+    position: fixed;
+    bottom: -200px;
+    left: 0;
+    width: 100%;
+    z-index: 99;
+    transition: all 0.5s ease;
+}
+
+.animate .pathfinder-navigation {
+    bottom: 0;
+    transition: all 0.5s ease;
+}
+
+.pathfinder-navcontent {
+    display: block;
+    padding: 20px;
+    background-color: #77529f;
+    border-radius: 4px;
+    box-shadow: 6px -4px 14px -5px #00000061;
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+    line-height: 26px;
+}
+
+.pathfinder-navcontent .white-btn {
+    background-color: #f79522;
+    padding: 12px 40px;
+    color: #ffffff;
+    border: none;
+    font-size: 20px;
+    font-family: 'Maven-medium';
+    transition: all 0.5s ease;
+    text-transform: uppercase;
+    position: relative;
+    z-index: 9;
+    border-radius: 0;
+    vertical-align: middile;
+}
+
+.pathheader {
+    position: absolute;
+    top: 73px;
+    right: 0;
+    display: inline-block;
+    transition: all 0.5s ease;
+}
+
+.shrink .pathheader {
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.5s ease;
+}
+
+.header_wrapper {
+    position: relative;
+}
+
+.pathheader .linkcontent {
+    width: 100%;
+    background-color: #f7941e;
+    color: #fff;
+    display: block;
+    padding: 8px;
+    text-transform: uppercase;
+    font-family: 'Maven-medium';
+}
+
+.pathheader .linkimage {
+    padding: 10px;
+    display: block;
+    background-color: #fff;
+}
+
+.page-packages .pathheader,
+.page-find_lab .pathheader,
+.page-mycart .pathheader {
+    display: none;
+}
+
+.sponsors-section {
+    padding: 60px 0 0;
+}
+
+.sponsor-innerwraper {
+    margin-bottom: 25px;
+}
+
+.page_pathfinder .sponsors-section .blackfont-title {
+    margin-bottom: 40px;
+}
+
+.sponsors-section .black-title {
+    margin-bottom: 0;
+    font-size: 24px;
+    font-family: 'Maven-Bold';
+    line-height: 30px;
+    padding: 20px 0;
+}
+
+.sponsorinner {
+    display: inline-block;
+    padding: 5px 20px;
+    position: relative;
+    max-width: 325px;
+    vertical-align: middle;
+    min-height: 80px;
+    line-height: 80px;
+}
+
+.sponsorinner img {
+    display: inline-block;
+}
+
+.sponsor-title {
+    border-right: 1px solid #dbdadc;
+    text-transform: capitalize;
+}
+
+.sponsorinner:not(:last-child):after {
+    content: "";
+    width: 1px;
+    right: 0;
+    position: absolute;
+    height: 50%;
+    top: 25%;
+    background-color: #dbdadc;
+}
+
+.sponsor-wraper:not(:last-child) {
+    border-bottom: 1px solid #dbdadc;
+    margin-bottom: 25px;
+}
+
+.fracontact-inner {
+    font-size: 18px;
+    padding: 24px 0;
+    min-height: 118px;
+    display: table;
+    vertical-align: middle;
+}
+
+.fracontact-inner p {
+    display: table-cell;
+    vertical-align: middle;
+    margin-bottom: 5px;
+}
+
+.franchise-page .pathfinder-registration {
+    padding: 50px 0;
+}
+
+.franchise-page .aboutdetail-section {
+    padding: 70px 0 50px;
+}
+
+.franchise-page .pathfinder-register {
+    bottom: 70px;
+}
+
+.cusmed-title {
+    font-size: 24px;
+    font-family: 'Maven-medium';
+    margin-bottom: 15px;
+}
+.about-single {
+    margin: 35px 0;
+    display: inline-block;
+    width: 100%;
+	position: relative;
+}
+.about-single:before {
+    content: "";
+    width: 80%;
+    height: calc(100% + 30px);
+    right: -15px;
+    top: -15px;
+    background-color: #ffffff;
+    position: absolute;
+    box-shadow: 1px 2px 5px 0 rgba(0, 0, 0, 0.2);
+}
+.about-single:nth-child(even) .img-wrap{
+	float: right
+}
+.about-single:nth-child(even):before{
+	left: auto;
+	left: -15px;
+}
+
+.noncore-teamwraper {
+    margin-top: 50px;
+}
+.coreteam-wraper.withbox-shadow {
+    margin-top: 30px;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 6px 0px rgba(0, 0, 0, 0.25);
+    padding: 15px 30px;
+}
+.teaminnercus-wraper{
+	margin-top: 50px;
+}
+.organizer-link {
+    color: #4e4e4e;
+    font-size: 20px;
+    font-weight: 600;
+}
+.spon-oppwrap .table tr td{
+	font-size: 16px;
+	line-height: 16px;
+	vertical-align: middle;
+	padding: 15px 8px;
+	text-align: center;
+}
+.spon-oppwrap .table tfoot tr th{
+	text-align: center;
+}
+.spon-oppwrap .table tr>td:first-child {
+    text-align: left;
+    font-weight: 600;
+    line-height: 20px;
+}
+.spon-oppwrap .table>thead>tr>th:first-child {
+		text-align: left;
+}
+.spon-oppwrap table{
+	margin-top: 25px;
+}
+.spon-oppwrap .table>thead>tr>th {
+    vertical-align: bottom;
+    border-bottom: 0px solid #ddd;
+    color: #ffffff;
+    font-weight: 400;
+    text-align: center;
+	padding: 18px 8px;
+}
+.spon-oppwrap table thead{
+    background-color: #5c2e91;
+	
+}
+.enqtitle small {
+    font-size: 75%;
+    font-weight: 400;
+    margin-bottom: 10px;
+    display: block;
+}
+.enqcall-detail p{
+	font-size: 15px;
+    font-family: 'Maven-medium';
+}
+.orgpoweredby-wraper{
+    background-color: #5c2e91;
+    padding: 30px 0 20px;
+}
+.orgtitle{
+	font-size: 13px;
+    font-family: 'Maven-medium';
+	text-align: center;
+	margin-bottom: 8px;
+}
+.preconf-section {
+    padding-bottom: 50px;
+}
+.preconf-section.spon-oppwrap .table tr td {
+    text-align: left;
+}
+.preconf-section.spon-oppwrap .table>thead>tr>th {
+    padding: 15px;
+    font-size: 18px;
+}
+
+@media (max-width: 767px){
+	.about-single:before {
+    display: none;
+}
+}
+.blackfont-title.text-pink small {
+    font-size: 15px;
+    color: #000;
+    line-height: 12px;
+    font-weight: 400;
+    font-family: 'Maven-Regular';
+}
+.forenq{
+    float: left;
+    font-size: 20px;
+    padding: 15px 15px 0;
+    margin-top: 15px;
+}
+.ms-drop ul > li.ms-select-all{
+	display: none;
+}
+
+
+select option.place{
+    color: #ccc;
+}
+
+.page_pathfinder .select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #8c8c8c;
+    font-family: 'Maven-Regular';
+    line-height: 50px;
+    font-size: 16px;
+    padding-left: 21px;
+
+}
